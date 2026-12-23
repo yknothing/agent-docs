@@ -7,13 +7,13 @@ name = "agent-docs"
 version = "0.1.0"
 description = "Multi-vendor AI/Agent documentation library: Skills + Workflow control plane with deterministic Python tools."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "yknothing" }]
 requires-python = ">=3.10"
 keywords = ["agent", "skills", "anthropic", "documentation", "pipeline"]
 classifiers = [
   "Development Status :: 3 - Alpha",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",

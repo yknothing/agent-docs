@@ -4,7 +4,7 @@
 
 当前 Stage 1 聚焦开发资料源材料的高质量收集与完善；Feishu 同步是资料 PASS 后的可选分发支线，后续再规划跨厂商 taxonomy、学习路径、深度分析与商品化。
 
-> ⚠️ **使用边界**：本仓库是抓取/规范化/分发的**工具链**。它抓取的官方文档与博客（anthropic.com / claude.com / platform.claude.com / code.claude.com 等）版权归原作者所有，**仅供个人或团队学习参考**。本仓库 LICENSE 是 MIT，但**不授予**对抓取内容的任何转售、再分发或商业打包许可。任何 "Stage 3 Productization" 必须在执行前完成独立的版权审查。
+> ⚠️ **使用边界**：本仓库是抓取/规范化/分发的**工具链**。它抓取的官方文档与博客（anthropic.com / claude.com / platform.claude.com / code.claude.com 等）版权归原作者所有，**仅供个人或团队学习参考**。本仓库 LICENSE 是 MITNC-1.0，但**不授予**对抓取内容的任何转售、再分发或商业打包许可。任何 "Stage 3 Productization" 必须在执行前完成独立的版权审查。
 
 | 厂商库 | 飞书根 | 状态 |
 |--------|--------|------|
